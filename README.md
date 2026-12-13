@@ -1,25 +1,36 @@
 # Organization projects
 
-A directory of public projects from [InnovateTech Solutions](https://github.com/InnovateTech-Solutions), collected here so they’re easy to find from my personal GitHub. The repositories and their commit histories still live in the organization.
+A portfolio index for work across **InnovateTech Solutions** and **Forbidden Squad**. Public repositories are linked directly. Private originals are described without source code, credentials, or private data. Where a public companion demo exists, it is linked and labeled separately.
 
-## Data and applied AI
+## InnovateTech Solutions
 
-- [ARIMA Prediction API](https://github.com/InnovateTech-Solutions/ARIMA-Prediction-API): Time-series forecasting API (Python).
-- [GovBot mobile prototype](https://github.com/InnovateTech-Solutions/GovBot): Flutter client. See also the separate [runnable GovBot retrieval demo](https://github.com/moh-sameer77/govbot-rag-demo).
+| Project | What it is | What you can open |
+| --- | --- | --- |
+| ARIMA Prediction API | Python time-series forecasting API | [Repository](https://github.com/InnovateTech-Solutions/ARIMA-Prediction-API) |
+| GovBot mobile | Flutter prototype | [Repository](https://github.com/InnovateTech-Solutions/GovBot) |
+| GovBot LLM | Python document retrieval and question-answering prototype | [Clean public retrieval demo](https://github.com/moh-sameer77/govbot-rag-demo); original private |
+| EV charging app | Flutter app for finding and booking charging stations | [Repository](https://github.com/InnovateTech-Solutions/Ev-car) |
+| EV charging admin panel | Companion admin project | [Repository](https://github.com/InnovateTech-Solutions/Ev-Car-Admin_panel) |
+| TaxProject | Dart project | [Repository](https://github.com/InnovateTech-Solutions/TaxProject) |
+| Daily Planning and Learning Management | Dart project | [Repository](https://github.com/InnovateTech-Solutions/Daily-Plaing-and-learing-mangmnent) |
+| Icare | Application repository | [Repository](https://github.com/InnovateTech-Solutions/Icare) |
+| Icare vendor app | Companion Dart project | [Repository](https://github.com/InnovateTech-Solutions/Icare-vednor) |
+| Agriculture app | Dart project | [Repository](https://github.com/InnovateTech-Solutions/agriculture) |
+| Agriculture admin guide | Companion Dart project | [Repository](https://github.com/InnovateTech-Solutions/agricultur_admin_guide) |
+| HealthPal | Application repository | [Repository](https://github.com/InnovateTech-Solutions/HealthPal) |
 
-## EV charging
+EV Car Backend is a private README-only placeholder; it is not presented as a runnable backend.
 
-- [EV charging app](https://github.com/InnovateTech-Solutions/Ev-car): Flutter app for finding and booking charging stations.
-- [EV charging admin panel](https://github.com/InnovateTech-Solutions/Ev-Car-Admin_panel): Companion admin project.
+## Forbidden Squad
 
-## Other public projects
+| Project | What it is | What you can open |
+| --- | --- | --- |
+| Smoking Detection reporting app | Express and MongoDB reporting application, separate from the original vision model | [Smoking Vision Review](https://github.com/moh-sameer77/smoking-vision-review), a newly built public vision system; original private |
+| FactChecker | Python evidence-checking backend | [Clean public evidence-checking demo](https://github.com/moh-sameer77/factchecker-demo); original private |
+| FactChecker frontend | Flutter client prototype | Private source |
+| Babysitter backend | Java/Spring Boot backend project | Private source |
+| Spider Store | Node.js web application organized around routes, controllers, and data models | Private source |
 
-- [TaxProject](https://github.com/InnovateTech-Solutions/TaxProject): Dart project.
-- [Daily Planning and Learning Management](https://github.com/InnovateTech-Solutions/Daily-Plaing-and-learing-mangmnent): Dart project.
-- [Icare](https://github.com/InnovateTech-Solutions/Icare): Project repository.
-- [Icare vendor app](https://github.com/InnovateTech-Solutions/Icare-vednor): Dart project.
-- [Agriculture app](https://github.com/InnovateTech-Solutions/agriculture): Dart project.
-- [Agriculture admin guide](https://github.com/InnovateTech-Solutions/agricultur_admin_guide): Companion Dart project.
-- [HealthPal](https://github.com/InnovateTech-Solutions/HealthPal): Project repository.
+Babysitter frontend, Smoke Detector Backend, and Reporting App are private empty repository placeholders. They are listed for completeness, not as delivered implementations.
 
 [Back to Mohammad’s GitHub profile](https://github.com/moh-sameer77)
